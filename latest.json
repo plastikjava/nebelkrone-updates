@@ -1,7 +1,7 @@
 {
-  "version": "0.1.6",
-  "file": "nebelkrone-0.1.6.zip",
-  "checksum": "9619a630c425f1d6ef89fdd7c99fa839fde92a03debacca6ca61a217892e5891",
-  "nativeBuild": 4,
-  "nativeFingerprint": "18d31ef2a6ff723705e929b57d170d5cd34086ebc040c4a3a1cd5c4b775febaf"
+  "version": "0.1.7",
+  "file": "nebelkrone-0.1.7.zip",
+  "checksum": "7fbeaa328b1baa362d49a1f517580651ffdbca856c6973d79f3b21074a9879e1",
+  "nativeBuild": 5,
+  "nativeFingerprint": "be8a4b37e2473f0677b5da2d14fb2e721277dff5d70b3d185aebe97369348c0f"
 }
